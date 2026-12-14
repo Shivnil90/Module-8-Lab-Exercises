@@ -1,0 +1,26 @@
+[{
+  "_id": {
+    "$oid": "6b0d277552012ce5cd09cf8f"
+  },
+  "user_id": 1,
+  "username": "rahul",
+  "email": "rahul@example.com",
+  "password_hash": "hashed_password_123",
+  "full_name": "Rahul Sharma",
+  "created_at": {
+    "$date": "2026-11-30T07:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0d278352012ce5cd09cf91"
+  },
+  "user_id": 2,
+  "username": "priya",
+  "email": "priya@example.com",
+  "password_hash": "hashed_password_456",
+  "full_name": "Priya Patel",
+  "created_at": {
+    "$date": "2026-11-30T07:05:00.000Z"
+  }
+}]

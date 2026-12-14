@@ -1,0 +1,20 @@
+[{
+  "_id": {
+    "$oid": "6b0d27d452012ce5cd09cf99"
+  },
+  "user_id": 2,
+  "post_id": 101,
+  "created_at": {
+    "$date": "2026-11-30T07:20:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0d27dd52012ce5cd09cf9b"
+  },
+  "user_id": 2,
+  "post_id": 102,
+  "created_at": {
+    "$date": "2026-11-30T07:25:00.000Z"
+  }
+}]

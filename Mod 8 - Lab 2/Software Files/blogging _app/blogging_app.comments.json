@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "6b0d27f352012ce5cd09cf9e"
+  },
+  "comment_id": 201,
+  "user_id": 2,
+  "post_id": 101,
+  "comment_text": "This is an informative and useful post!",
+  "created_at": {
+    "$date": "2026-11-30T07:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b0d27fa52012ce5cd09cfa0"
+  },
+  "comment_id": 202,
+  "user_id": 2,
+  "post_id": 102,
+  "comment_text": "I enjoyed reading this article about digital innovation.",
+  "created_at": {
+    "$date": "2026-11-30T07:35:00.000Z"
+  }
+}]
